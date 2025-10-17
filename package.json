@@ -1,0 +1,17 @@
+{
+  "name": "llm-code-deployment-api",
+  "version": "1.0.0",
+  "description": "Automated LLM code generation and deployment API (OpenAI).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "body-parser": "^1.20.2",
+    "openai": "^4.0.0",
+    "axios": "^1.7.2",
+    "simple-git": "^3.24.0",
+    "dotenv": "^16.4.5"
+  }
+}
